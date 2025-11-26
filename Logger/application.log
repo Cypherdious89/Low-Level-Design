@@ -1,0 +1,17 @@
+[2025-11-04 21:54:23.466] [INFO   ] [ApplicationCore] System startup complete.
+[2025-11-04 21:54:23.467] [WARNING] External API is deprecated. Please update.
+[2025-11-04 21:54:23.470] [INFO   ] [Worker-1] Processing record 0
+[2025-11-04 21:54:23.470] [ERROR  ] [Worker-3] Failed to process event 0
+[2025-11-04 21:54:23.470] [WARNING] [Worker-2] Cache miss for item 0
+[2025-11-04 21:54:23.483] [ERROR  ] [Worker-3] Failed to process event 1
+[2025-11-04 21:54:23.483] [INFO   ] [Worker-1] Processing record 1
+[2025-11-04 21:54:23.483] [WARNING] [Worker-2] Cache miss for item 1
+[2025-11-04 21:54:23.495] [ERROR  ] [Worker-3] Failed to process event 2
+[2025-11-04 21:54:23.495] [INFO   ] [Worker-1] Processing record 2
+[2025-11-04 21:54:23.495] [WARNING] [Worker-2] Cache miss for item 2
+[2025-11-04 21:54:23.508] [ERROR  ] [Worker-3] Failed to process event 3
+[2025-11-04 21:54:23.508] [INFO   ] [Worker-1] Processing record 3
+[2025-11-04 21:54:23.508] [WARNING] [Worker-2] Cache miss for item 3
+[2025-11-04 21:54:23.521] [ERROR  ] [Worker-3] Failed to process event 4
+[2025-11-04 21:54:23.521] [WARNING] [Worker-2] Cache miss for item 4
+[2025-11-04 21:54:23.521] [INFO   ] [Worker-1] Processing record 4
